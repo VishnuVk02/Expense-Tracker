@@ -1,70 +1,98 @@
-# Getting Started with Create React App
+# Kanakku - Mobile Expense Tracker
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, mobile-first expense tracking web application built with React. Kanakku helps you track your daily expenses with an intuitive interface optimized for mobile devices.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+- 📱 **Mobile-First Design**: Optimized for mobile devices with touch-friendly interface
+- 💰 **Expense Management**: Add, view, and delete expenses with ease
+- 📊 **Category Filtering**: Filter expenses by categories (Food, Transport, Entertainment, etc.)
+- 💾 **Local Storage**: Data persists in browser localStorage
+- 🎨 **Modern UI**: Beautiful gradient design with smooth animations
+- 📅 **Smart Date Display**: Shows "Today", "Yesterday", or formatted dates
+- 🗑️ **Easy Deletion**: Swipe-friendly delete buttons for expenses
 
-### `npm start`
+## Categories
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- 🍕 Food
+- 🚗 Transport
+- 🎬 Entertainment
+- 🛍️ Shopping
+- 📄 Bills
+- 📝 Other
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Getting Started
 
-### `npm test`
+### Prerequisites
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- Node.js (version 14 or higher)
+- npm or yarn
 
-### `npm run build`
+### Installation
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+1. Clone the repository or navigate to the project directory
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+3. Start the development server:
+   ```bash
+   npm start
+   ```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+4. Open [http://localhost:3000](http://localhost:3000) to view it in the browser
 
-### `npm run eject`
+### Building for Production
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```bash
+npm run build
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Usage
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+1. **Add Expense**: Tap the "+ Add Expense" button to add a new expense
+2. **Fill Details**: Enter description, amount, and select a category
+3. **View Expenses**: See all your expenses listed with category icons and dates
+4. **Filter**: Use the category filters at the top to view expenses by category
+5. **Delete**: Tap the trash icon to remove an expense
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Technology Stack
 
-## Learn More
+- **React 19**: Modern React with hooks
+- **CSS3**: Custom mobile-first styling with gradients and animations
+- **LocalStorage**: Client-side data persistence
+- **Responsive Design**: Mobile-optimized with touch interactions
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## Mobile Optimizations
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+- Touch-friendly buttons and inputs
+- Horizontal scrolling category filters
+- Optimized viewport settings
+- Smooth animations and transitions
+- Proper touch targets (minimum 44px)
+- Mobile-first responsive design
 
-### Code Splitting
+## Browser Support
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+- Chrome (latest)
+- Firefox (latest)
+- Safari (latest)
+- Edge (latest)
+- Mobile browsers (iOS Safari, Chrome Mobile)
 
-### Analyzing the Bundle Size
+## Contributing
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Test on mobile devices
+5. Submit a pull request
 
-### Making a Progressive Web App
+## License
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+This project is open source and available under the [MIT License](LICENSE).
 
-### Advanced Configuration
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Built with ❤️ for mobile expense tracking
